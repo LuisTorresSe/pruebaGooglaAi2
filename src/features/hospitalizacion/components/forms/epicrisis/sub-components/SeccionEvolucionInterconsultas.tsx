@@ -28,7 +28,7 @@ export function SeccionEvolucionInterconsultas({
 
       <div className="space-y-2">
         <label htmlFor="descripcionEvolucion" className="text-xs font-bold text-slate-700 uppercase tracking-wider block">
-          Descripción de la Evolución Médica Global (Curso en Piso)
+          Descripción de ica Global (Curso en Piso)
         </label>
         <textarea
           id="descripcionEvolucion"
