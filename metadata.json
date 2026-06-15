@@ -1,0 +1,8 @@
+{
+  "name": "Remix: INSN - Historia Electronica - Prueba",
+  "description": "Módulo de hospitalización para ERP pediátrico, incluyendo gestión de epicrisis y altas médicas con capacidades de impresión y diseño moderno.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
